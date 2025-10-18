@@ -1,0 +1,17 @@
+/* Global / Theme */
+body { margin:0; font-family: 'Orbitron', sans-serif; background:#000; color:#0ff; }
+.hidden { display:none; }
+#boot-overlay { position:fixed; inset:0; display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.9); z-index:50; }
+.boot-window { padding:20px; border:1px solid #0ff; width:80%; max-width:500px; }
+
+#login-panel { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:rgba(0,0,0,0.5); padding:20px; border-radius:8px; text-align:center; }
+#access-input { width:80%; padding:10px; margin:10px 0; background:transparent; border:1px solid #0ff; color:#0ff; }
+#login-btn { padding:10px 20px; background:#0ff; border:none; color:#000; cursor:pointer; }
+
+#dashboard header { display:flex; justify-content:space-between; padding:10px; border-bottom:1px solid #0ff; font-size:12px; }
+#hud-buttons { display:flex; gap:10px; padding:10px; }
+.hud-btn { padding:8px 12px; background:rgba(0,255,255,0.2); border:1px solid #0ff; cursor:pointer; font-size:11px; }
+
+.panel-content { position:fixed; top:70px; left:10%; width:80%; height:70%; background:rgba(0,0,0,0.8); border:1px solid #0ff; padding:15px; overflow:auto; }
+.panel-close { position:absolute; top:10px; right:10px; background:#0ff; border:none; cursor:pointer; font-size:10px; }
+.map-placeholder { height:200px; border:1px dashed #0ff; display:flex; align-items:center; justify-content:center; }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>S.H.I.N.O.B.I HUD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- BOOT OVERLAY -->
+<div id="boot-overlay">
+  <div class="boot-window">
+    <div id="boot-log"></div>
+    <div class="boot-footer">
+      <span id="boot-status">INITIALIZING</span>
+      <div class="boot-progress"><div id="boot-bar"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- LOGIN PANEL -->
+<div id="login-panel" class="hidden">
+  <h2>S.H.I.N.O.B.I</h2>
+  <input id="access-input" type="password" placeholder="Enter Access Code" />
+  <button id="login-btn">LOGIN</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="hidden">
+  <header>
+    <div>S.H.I.N.O.B.I v1.0</div>
+    <div>GLOBAL NINJA OPS</div>
+    <div id="user-label">USER: WORLD LEADER</div>
+  </header>
+
+  <!-- HUD Buttons -->
+<div id="hud-buttons">
+  <button class="hud-btn" data-target="characters">Characters</button>
+  <button class="hud-btn" data-target="map">World Map</button>
+  <button class="hud-btn" data-target="chakra">Chakra / Jutsu</button>
+  <button class="hud-btn" data-target="levels">S.H.I.N.O.B.I Levels</button>
+</div>
+
+<!-- Panels -->
+<div id="characters" class="panel" style="display:none;">
+  <button class="close-btn">✖</button>
+  <h2>Characters Panel</h2>
+  <p>Character details go here...</p>
+</div>
+
+<div id="map" class="panel" style="display:none;">
+  <button class="close-btn">✖</button>
+  <h2>World Map</h2>
+  <p>Map content here...</p>
+</div>
+
+<div id="chakra" class="panel" style="display:none;">
+  <button class="close-btn">✖</button>
+  <h2>Chakra / Jutsu</h2>
+  <p>Chakra stats and jutsu info here...</p>
+</div>
+
+<div id="levels" class="panel" style="display:none;">
+  <button class="close-btn">✖</button>
+  <h2>S.H.I.N.O.B.I Levels</h2>
+  <p>Access levels and rank info...</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
